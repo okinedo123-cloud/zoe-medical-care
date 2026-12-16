@@ -1,0 +1,902 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Zoe Medical Care, LLC, Huntsville, Alabama. Internal Medicine, Endocrinology, Hospital Medicine, Preventive Medicine and Academic Research.">
+
+<title>Zoe Medical Care | Huntsville, Alabama</title>
+
+<style>
+:root {
+  --navy: #123e50;
+  --teal: #087f82;
+  --gold: #d4b36a;
+  --light: #f1f7f8;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263b45;
+  line-height: 1.7;
+  background: white;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+  border-bottom: 4px solid var(--gold);
+}
+
+header h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+header p {
+  color: #dcecef;
+  margin: 8px 0;
+}
+
+nav {
+  background: #092c3c;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  font-size: 15px;
+}
+
+nav a:hover, nav a:focus {
+  background: var(--teal);
+  border-radius: 5px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #123e50, #087f82);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.hero h2 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 0 0 20px;
+}
+
+.hero p {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  font-size: 19px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--teal);
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.hero .button {
+  background: white;
+  color: var(--navy);
+}
+
+section {
+  padding: 60px 22px;
+  scroll-margin-top: 20px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: var(--navy);
+  margin: 0 0 25px;
+}
+
+.intro {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.light {
+  background: var(--light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border-top: 4px solid var(--teal);
+  box-shadow: 0 4px 16px rgba(0,0,0,.07);
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-top: 0;
+}
+
+.physician {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  padding: 35px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #dce6e8;
+}
+
+.physician h3 {
+  font-size: 28px;
+  color: var(--navy);
+  margin: 0;
+}
+
+.credentials {
+  color: var(--teal);
+  font-weight: bold;
+}
+
+.research-feature {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 40px 0;
+  border: 1px solid #dce6e8;
+  box-shadow: 0 4px 16px rgba(0,0,0,.08);
+}
+
+.research-header {
+  background: var(--navy);
+  color: white;
+  padding: 28px;
+  border-bottom: 4px solid var(--gold);
+}
+
+.research-header h3 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.research-header p {
+  margin: 8px 0 0;
+  color: #dcecef;
+}
+
+.research-body {
+  padding: 35px;
+}
+
+.research-title {
+  font-size: 24px;
+  color: var(--navy);
+  line-height: 1.5;
+}
+
+.research-status {
+  display: inline-block;
+  background: #e7f5ef;
+  color: #176b45;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.research-body a {
+  color: var(--teal);
+}
+
+.contact {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.contact a {
+  color: var(--teal);
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 4px solid var(--gold);
+}
+
+footer a {
+  color: white;
+}
+
+.notice {
+  font-size: 14px;
+  color: #52646c;
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 40px 18px;
+  }
+
+  .hero {
+    padding: 55px 20px;
+  }
+
+  nav a {
+    padding: 6px 9px;
+    font-size: 13px;
+  }
+
+  .research-body {
+    padding: 22px;
+  }
+
+  .research-title {
+    font-size: 21px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ZOE MEDICAL CARE</h1>
+  <p>Internal Medicine • Endocrinology • Hospital Medicine</p>
+  <p>Huntsville, Alabama, USA</p>
+</header>
+
+<nav aria-label="Main navigation">
+  <a href="#home">Home</a>
+  <a href="#about">About Us</a>
+  <a href="#services">Medical Services</a>
+  <a href="#physician">Physician</a>
+  <a href="#research">Research</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section class="hero" id="home">
+
+  <h2>Compassionate Care. Clinical Excellence.</h2>
+
+  <p>
+    Dedicated to comprehensive, evidence-based and
+    patient-centered medical care, promoting health,
+    wellness and improved quality of life.
+  </p>
+
+  <a class="button" href="#services">
+    Explore Our Clinical Services
+  </a>
+
+</section>
+
+<section id="about">
+
+  <div class="container">
+
+    <h2 class="section-title">About Zoe Medical Care</h2>
+
+    <div class="intro">
+
+      <p>
+        Zoe Medical Care, LLC is a medical practice
+        based in Huntsville, Alabama, dedicated to
+        adult healthcare, disease prevention, chronic
+        disease management and clinical excellence.
+      </p>
+
+      <p>
+        Our clinical focus encompasses internal medicine,
+        endocrinology and hospital medicine, with an
+        emphasis on evidence-based medical practice,
+        patient education and individualized care.
+      </p>
+
+      <h3>Our Mission</h3>
+
+      <p>
+        To promote health and improve patient outcomes
+        through compassionate medical care, clinical
+        knowledge, preventive medicine, academic
+        research and continuous professional development.
+      </p>
+
+      <h3>Our Vision</h3>
+
+      <p>
+        To advance excellence in adult healthcare
+        through the integration of clinical medicine,
+        medical education and evidence-based research.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="light" id="services">
+
+  <div class="container">
+
+    <h2 class="section-title">Areas of Clinical Practice</h2>
+
+    <div class="grid">
+
+      <article class="card">
+
+        <h3>Internal Medicine</h3>
+
+        <p>
+          Comprehensive adult medical care, diagnosis,
+          treatment and management of acute and chronic
+          medical conditions.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Endocrinology</h3>
+
+        <p>
+          Clinical focus on diabetes, thyroid disorders,
+          hormonal conditions, obesity and metabolic
+          diseases.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Hospital Medicine</h3>
+
+        <p>
+          Clinical expertise in the medical management
+          of hospitalized adults, complex medical
+          conditions and transitions of care.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Primary Care</h3>
+
+        <p>
+          Comprehensive adult healthcare, routine
+          medical evaluations and continuity of care.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Diabetes and Metabolic Health</h3>
+
+        <p>
+          Diabetes management, metabolic risk assessment,
+          weight management and patient education.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Thyroid Disorders</h3>
+
+        <p>
+          Evaluation and management of thyroid dysfunction
+          and other thyroid-related medical conditions.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Preventive Medicine</h3>
+
+        <p>
+          Health screening, risk reduction, lifestyle
+          counseling and disease prevention.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Chronic Disease Management</h3>
+
+        <p>
+          Long-term management of hypertension, diabetes,
+          dyslipidemia and other chronic medical conditions.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Patient Education</h3>
+
+        <p>
+          Promoting informed healthcare decisions through
+          accessible medical information and education.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="physician">
+
+  <div class="container">
+
+    <h2 class="section-title">Our Physician</h2>
+
+    <div class="physician">
+
+      <h3>Clement U. Okinedo, MD</h3>
+
+      <p>President and Managing Physician</p>
+
+      <p class="credentials">
+        Board Certified in Internal Medicine
+      </p>
+
+      <p class="credentials">
+        Postgraduate Diploma in Endocrinology
+      </p>
+
+      <p class="credentials">
+        MSc Endocrinology — In Progress
+      </p>
+
+      <p>
+        University of South Wales, United Kingdom
+      </p>
+
+      <p>
+        Dr. Okinedo is an internal medicine physician
+        with postgraduate training in endocrinology
+        and clinical interests in hospital medicine,
+        diabetes, thyroid disorders, metabolic diseases,
+        preventive healthcare and clinical research.
+      </p>
+
+      <p>
+        His professional interests include evidence-based
+        medicine, medical education, endocrine research
+        and the application of clinical research to
+        improve patient outcomes.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="light" id="research">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Academic and Clinical Research
+    </h2>
+
+    <div class="intro">
+
+      <p>
+        Zoe Medical Care supports continuing medical
+        education, evidence-based clinical practice
+        and academic research interests aimed at
+        improving healthcare outcomes.
+      </p>
+
+      <p>
+        Our academic interests encompass internal medicine,
+        endocrinology, metabolic medicine, therapeutic
+        safety, epidemiology and real-world clinical evidence.
+      </p>
+
+    </div>
+
+    <article class="research-feature">
+
+      <div class="research-header">
+
+        <h3>Current Research</h3>
+
+        <p>
+          University of South Wales, United Kingdom
+        </p>
+
+      </div>
+
+      <div class="research-body">
+
+        <span class="research-status">
+          Research Ongoing
+        </span>
+
+        <h3>
+          Master of Science (MSc) in Endocrinology
+        </h3>
+
+        <p>
+          <strong>Researcher:</strong>
+          Clement U. Okinedo, MD
+        </p>
+
+        <p>
+          <strong>Academic Institution:</strong>
+          University of South Wales, United Kingdom
+        </p>
+
+        <hr>
+
+        <p><strong>Research Title</strong></p>
+
+        <h3 class="research-title">
+
+          Comparative Thyroid Safety Profiles of
+          GLP-1-Based Therapies: A PRISMA-Compliant
+          Systematic Review and Critical Appraisal
+          of Human Clinical Evidence.
+
+        </h3>
+
+        <h3>Research Overview</h3>
+
+        <p>
+          This research critically evaluates the available
+          human clinical evidence concerning the thyroid
+          safety of glucagon-like peptide-1 (GLP-1)-based
+          therapies, with particular emphasis on thyroid-related
+          outcomes, comparative safety profiles and implications
+          for evidence-based clinical practice.
+        </p>
+
+        <p>
+          The research seeks to improve understanding of
+          the relationship between GLP-1-based therapies
+          and thyroid health, an important area of
+          contemporary endocrine and metabolic medicine.
+        </p>
+
+        <h3>Research Methodology</h3>
+
+        <ul>
+
+          <li>
+            PRISMA-compliant systematic review.
+          </li>
+
+          <li>
+            Critical appraisal of human clinical evidence.
+          </li>
+
+          <li>
+            Evaluation of thyroid-related safety outcomes.
+          </li>
+
+          <li>
+            Comparative assessment of GLP-1-based therapies.
+          </li>
+
+          <li>
+            Evidence synthesis and clinical interpretation.
+          </li>
+
+        </ul>
+
+        <h3>Clinical Relevance</h3>
+
+        <p>
+          This research aims to contribute to the
+          understanding of therapeutic safety and support
+          informed clinical decision-making in the
+          management of diabetes, obesity and related
+          endocrine and metabolic conditions.
+        </p>
+
+        <p>
+
+          <strong>Academic Institution:</strong>
+
+          <a href="https://www.southwales.ac.uk/"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            University of South Wales
+
+          </a>
+
+        </p>
+
+      </div>
+
+    </article>
+
+    <h2 class="section-title">
+      Additional Research Interests
+    </h2>
+
+    <div class="grid">
+
+      <article class="card">
+
+        <h3>Endocrine and Metabolic Research</h3>
+
+        <p>
+          Research interests in diabetes, obesity,
+          thyroid disorders and metabolic diseases.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>GLP-1-Based Therapies</h3>
+
+        <p>
+          Academic interests in the effectiveness,
+          safety and endocrine outcomes associated
+          with GLP-1-based therapies.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Thyroid Safety and Pharmacovigilance</h3>
+
+        <p>
+          Research interests in thyroid-related outcomes,
+          medication safety and the evaluation of
+          endocrine adverse events.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Real-World Evidence</h3>
+
+        <p>
+          Research interests in epidemiology,
+          observational studies and the use of
+          appropriately governed healthcare data.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Hospital Medicine Research</h3>
+
+        <p>
+          Academic interests in inpatient clinical
+          outcomes, chronic disease management,
+          patient safety and transitions of care.
+        </p>
+
+      </article>
+
+      <article class="card">
+
+        <h3>Academic Collaboration</h3>
+
+        <p>
+          Interest in opportunities for academic
+          collaboration, professional development
+          and responsible medical research.
+        </p>
+
+      </article>
+
+    </div>
+
+    <h3>Research Ethics and Governance</h3>
+
+    <p>
+      Zoe Medical Care recognizes the importance of
+      research integrity, ethical conduct, patient
+      confidentiality, responsible data management
+      and scientific transparency.
+    </p>
+
+    <p class="notice">
+      Research activities requiring institutional,
+      ethical or data-access approvals are subject
+      to the applicable approval processes.
+      Academic affiliations described on this website
+      relate to the physician's academic activities
+      and do not imply institutional endorsement
+      of the medical practice.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="contact">
+
+  <div class="container contact">
+
+    <h2 class="section-title">Contact Us</h2>
+
+    <h3>Zoe Medical Care, LLC</h3>
+
+    <p>Huntsville, Alabama, United States</p>
+
+    <p>
+      <strong>
+        Institutional and Academic Correspondence
+      </strong>
+    </p>
+
+    <p>
+
+      <a href="mailto:clementokinedomd@zoemedicalcare.org">
+
+        clementokinedomd@zoemedicalcare.org
+
+      </a>
+
+    </p>
+
+    <p>
+
+      <a href="https://zoemedicalcare.org">
+
+        zoemedicalcare.org
+
+      </a>
+
+    </p>
+
+    <p class="notice">
+      Please do not send confidential patient information,
+      medical records or urgent medical requests to this
+      email address.
+    </p>
+
+    <p class="notice">
+      For a medical emergency, call 911.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="light" id="privacy">
+
+  <div class="container">
+
+    <h2 class="section-title">Website Privacy Policy</h2>
+
+    <p>
+      This website provides general institutional and
+      educational information about Zoe Medical Care, LLC.
+    </p>
+
+    <p>
+      This website does not currently provide online
+      patient registration, payment processing or
+      electronic medical record access.
+    </p>
+
+    <p>
+      Our website does not request medical records or
+      protected health information. Website infrastructure
+      providers may process technical information necessary
+      for hosting, security and website delivery.
+    </p>
+
+    <p>
+      Information provided on this website is not a
+      substitute for individualized medical advice,
+      diagnosis or treatment.
+    </p>
+
+    <p>
+      This website privacy policy is separate from the
+      practice's Notice of Privacy Practices governing
+      patient health information.
+    </p>
+
+    <p>
+      Questions regarding this website may be directed to
+      our institutional email address.
+    </p>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <h3>ZOE MEDICAL CARE, LLC</h3>
+
+  <p>
+    Internal Medicine • Endocrinology • Hospital Medicine
+  </p>
+
+  <p>Huntsville, Alabama, USA</p>
+
+  <p>
+    Compassionate Care. Clinical Excellence.
+  </p>
+
+  <p>
+
+    <a href="#privacy">Privacy Policy</a>
+
+    |
+
+    <a href="#research">Research</a>
+
+    |
+
+    <a href="#contact">Contact Us</a>
+
+  </p>
+
+  <p>
+    &copy; 2026 Zoe Medical Care, LLC.
+    All rights reserved.
+  </p>
+
+</footer>
+
+</body>
+</html>
