@@ -22,6 +22,21 @@
     grid-column: span 2;
   }
 }
+#services .grid {
+  container-type: inline-size;
+}
+
+@container (min-width: 779px) {
+  #services .immigration-exams {
+    grid-column: span 2;
+  }
+}
+
+@container (min-width: 1046px) {
+  #services .patient-education {
+    grid-column: span 2;
+  }
+}
 <style>
 :root {
   --navy: #123e50;
@@ -462,9 +477,10 @@ a:focus-visible {
         <p>Long-term management of hypertension, diabetes, dyslipidemia and other chronic medical conditions.</p>
       </article>
 
-      <article class="card">
-        <h3>Patient Education</h3>
-        <p>Promoting informed healthcare decisions through accessible medical information and education.</p>
+      <article class="card patient-education">
+      <h3>Patient Education</h3>
+      <p>Explore short videos on diabetes, heart health, nutrition, and other health topics in plain language.</p>
+      <p><a href="https://www.patienteducationtelevision.org/#library">Browse Patient Education Television</a></p>
       </article>
 
       <article class="card immigration-exams">
